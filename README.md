@@ -1,8 +1,8 @@
 <div align="center">
   
-  ![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,16,18,20&height=220&section=header&text=Samuel%20Cotinguiba&fontSize=70&animation=fadeIn&fontAlignY=35&desc=Programador%20Full%20Stack&descAlignY=55&descAlign=50)
+  ![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,16,18,20&height=220&section=header&text=Samuel%20Cotinguiba&fontSize=70&animation=fadeIn&fontAlignY=35&desc=DevOps%20%7C%202x%20AWS%20Certified&descAlignY=55&descAlign=50)
   
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=20&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Bem-vindo+ao+meu+perfil!+%F0%9F%91%BE;Programador+Python+%26+C%2B%2B+%F0%9F%90%8D;Desenvolvedor+Full-Stack+%F0%9F%8E%AE;+Always+Learning%2C+Always+Coding+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=20&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Bem-vindo+ao+meu+perfil!+%F0%9F%91%BE;DevOps+%26+Cloud+%E2%98%81%EF%B8%8F;2x+AWS+Certified+%F0%9F%8F%85;Terraform+%2B+Kubernetes+%2B+CI%2FCD+%F0%9F%9A%80" alt="Typing SVG" />
   
 </div>
 
@@ -14,15 +14,23 @@
 class SamuelCotinguiba:
     def __init__(self):
         self.name = "Samuel Cotinguiba"
-        self.role = "Full Stack Developer"
+        self.role = "DevOps"
         self.location = "Vitória da Conquista, BA"
         self.current_level = "Sempre evoluindo "
         
+        self.certifications = [
+            "AWS Certified Cloud Practitioner",
+            "AWS Certified AI Practitioner",
+            "FinOps Certified Practitioner"
+        ]
+
         self.skills = {
-            "backend": ["Python", "C++", "Solidity"],
-            "frontend": ["HTML", "CSS", "JavaScript"],
+            "cloud": ["AWS", "Cloudflare"],
+            "iac": ["Terraform"],
+            "containers": ["Docker", "Kubernetes"],
+            "ci_cd": ["GitHub Actions", "Jenkins", "Argo CD"],
             "learning": ["Engenharia da Computação (em progresso)"],
-            "interests": ["Web Development", "Blockchain", "Smart Contracts", "NFTs"]
+            "interests": ["Cloud", "Automação", "Observabilidade", "FinOps"]
         }
     
     def say_hi(self):
@@ -34,35 +42,68 @@ dev.say_hi()
 
 <br>
 
+## ☁️ Certificações & Formação
+
+<div align="center">
+
+<a href="https://www.credly.com/badges/f7e76f16-bb75-4a8c-bf9a-6222b3fd08c5/public_url"><img src="https://images.credly.com/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" width="150" alt="AWS Certified Cloud Practitioner" title="AWS Certified Cloud Practitioner" /></a>
+<a href="https://www.credly.com/badges/3f2e5ff9-2132-4e13-8117-1869ff653416/public_url"><img src="https://images.credly.com/images/4d4693bb-530e-4bca-9327-de07f3aa2348/image.png" width="150" alt="AWS Certified AI Practitioner" title="AWS Certified AI Practitioner" /></a>
+<a href="https://www.credly.com/badges/df3f0b27-7655-4f7d-bd06-e6af13008c52/public_url"><img src="https://images.credly.com/images/48bb3d78-dfb4-4b50-9498-b484824dfb5b/blob" width="150" alt="FinOps Certified Practitioner" title="FinOps Certified Practitioner" /></a>
+<a href="https://www.credly.com/badges/116e6b48-9299-47e3-9264-3c21a8515a42/public_url"><img src="https://images.credly.com/images/44e2c252-5d19-4574-9646-005f7225bf53/image.png" width="150" alt="AWS re/Start Graduate" title="AWS re/Start Graduate" /></a>
+
+<sub>Clique em um badge para verificar no Credly</sub>
+
+</div>
+
+<br>
+
 ## 🛠️ Tech Stack & Ferramentas
 
 <div align="center">
 
-### 💻 Linguagens de Programação
+### ☁️ Cloud
+![AWS](https://img.shields.io/badge/AWS-8B5CF6?style=for-the-badge&labelColor=2D1B69)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-A855F7?style=for-the-badge&logo=cloudflare&logoColor=white&labelColor=2D1B69)
+
+### 🏗️ Infraestrutura como Código & Containers
+![Terraform](https://img.shields.io/badge/Terraform-8B5CF6?style=for-the-badge&logo=terraform&logoColor=white&labelColor=2D1B69)
+![Docker](https://img.shields.io/badge/Docker-A855F7?style=for-the-badge&logo=docker&logoColor=white&labelColor=2D1B69)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-9333EA?style=for-the-badge&logo=kubernetes&logoColor=white&labelColor=2D1B69)
+
+### 🔄 CI/CD & GitOps
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-8B5CF6?style=for-the-badge&logo=githubactions&logoColor=white&labelColor=2D1B69)
+![Jenkins](https://img.shields.io/badge/Jenkins-A855F7?style=for-the-badge&logo=jenkins&logoColor=white&labelColor=2D1B69)
+![Argo CD](https://img.shields.io/badge/Argo_CD-9333EA?style=for-the-badge&logo=argo&logoColor=white&labelColor=2D1B69)
+
+### 💻 Linguagens & Base
 ![Python](https://img.shields.io/badge/Python-8B5CF6?style=for-the-badge&logo=python&logoColor=white&labelColor=2D1B69)
-![C++](https://img.shields.io/badge/C++-A855F7?style=for-the-badge&logo=cplusplus&logoColor=white&labelColor=2D1B69)
-![JavaScript](https://img.shields.io/badge/JavaScript-9333EA?style=for-the-badge&logo=javascript&logoColor=white&labelColor=2D1B69)
-![Node.js](https://img.shields.io/badge/Node.js-8B5CF6?style=for-the-badge&logo=nodedotjs&logoColor=white&labelColor=2D1B69)
-![Solidity](https://img.shields.io/badge/Solidity-A855F7?style=for-the-badge&logo=solidity&logoColor=white&labelColor=2D1B69)
-
-### 🎨 Front-End
-![HTML5](https://img.shields.io/badge/HTML5-8B5CF6?style=for-the-badge&logo=html5&logoColor=white&labelColor=2D1B69)
-![CSS3](https://img.shields.io/badge/CSS3-A855F7?style=for-the-badge&logo=css3-alt&logoColor=white&labelColor=2D1B69)
-
-### 🔧 Ferramentas & Outros
-![Git](https://img.shields.io/badge/Git-9333EA?style=for-the-badge&logo=git&logoColor=white&labelColor=2D1B69)
-![VS Code](https://img.shields.io/badge/VS_Code-8B5CF6?style=for-the-badge&logo=visualstudiocode&logoColor=white&labelColor=2D1B69)
-![GitHub](https://img.shields.io/badge/GitHub-A855F7?style=for-the-badge&logo=github&logoColor=white&labelColor=2D1B69)
-
-### 🧠 Blockchain & Smart Contracts
-![Solidity](https://img.shields.io/badge/Solidity-8B5CF6?style=for-the-badge&logo=solidity&logoColor=white&labelColor=2D1B69)
-![Hardhat](https://img.shields.io/badge/Hardhat-A855F7?style=for-the-badge&logoColor=white&labelColor=2D1B69)
-![Truffle/Ganache](https://img.shields.io/badge/Truffle/Ganache-9333EA?style=for-the-badge&logoColor=white&labelColor=2D1B69)
-![Web3.js](https://img.shields.io/badge/Web3.js-8B5CF6?style=for-the-badge&logoColor=white&labelColor=2D1B69)
-![OpenSea](https://img.shields.io/badge/OpenSea-A855F7?style=for-the-badge&logo=opensea&logoColor=white&labelColor=2D1B69)
-![Uptick NFT](https://img.shields.io/badge/Uptick_NFT-9333EA?style=for-the-badge&logoColor=white&labelColor=2D1B69)
+![Bash](https://img.shields.io/badge/Bash-A855F7?style=for-the-badge&logo=gnubash&logoColor=white&labelColor=2D1B69)
+![Linux](https://img.shields.io/badge/Linux-9333EA?style=for-the-badge&logo=linux&logoColor=white&labelColor=2D1B69)
+![Git](https://img.shields.io/badge/Git-8B5CF6?style=for-the-badge&logo=git&logoColor=white&labelColor=2D1B69)
 
 </div>
+
+<br>
+
+## 🎯 Projetos em Destaque
+
+### 🛰️ [AERO](https://github.com/samuelcotinguiba/AERO-Prod) · em desenvolvimento
+
+Monitor de infraestrutura multi-cloud: reúne em um só painel a saúde de recursos em provedores como AWS e Cloudflare, além do uptime dos sites.
+Envia alertas push no celular e usa IA para ajudar no diagnóstico de incidentes, com ações executadas só após aprovação. Projeto em equipe.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>⚙️ <a href="https://github.com/samuelcotinguiba/DevOps_Projeto">DevOps na AWS</a></h4>
+      Projeto de estudo do ciclo completo de entrega: rede e cluster EKS com Terraform, imagens no ECR, GitHub Actions e deploy via GitOps com Argo CD.
+    </td>
+    <td width="50%" valign="top">
+      <h4>🎮 <a href="https://github.com/samuelcotinguiba/terraform_training">Terraform Training</a></h4>
+      Laboratório prático com 12 níveis de Terraform e 9 missões de AWS, rodando localmente com LocalStack, sem custo.
+    </td>
+  </tr>
+</table>
 
 <br>
 
@@ -82,47 +123,13 @@ dev.say_hi()
 
 <br>
 
-## 🏆 GitHub Troféus
-
-<div align="center">
-  
-  ![](https://github-profile-trophy.vercel.app/?username=samuelcotinguiba&theme=darkhub&no-frame=true&no-bg=true&margin-w=4&column=7&title_color=A855F7&icon_color=A855F7&text_color=FFFFFF)
-  
-</div>
-
-<br>
-
-## 🎯 Projetos em Destaque
-
-<div align="center">
-
-[![ReadMe Card](https://github-readme-stats-hazel-nine-84.vercel.app/api/pin/?username=samuelcotinguiba&repo=algoritmo_huffman&theme=midnight-purple&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=A855F7&text_color=C9D1D9)](https://github.com/samuelcotinguiba/algoritmo_huffman)
-[![ReadMe Card](https://github-readme-stats-hazel-nine-84.vercel.app/api/pin/?username=samuelcotinguiba&repo=ContratoSolidity&theme=midnight-purple&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=A855F7&text_color=C9D1D9)](https://github.com/samuelcotinguiba/ContratoSolidity)
-
-[![ReadMe Card](https://github-readme-stats-hazel-nine-84.vercel.app/api/pin/?username=samuelcotinguiba&repo=algoritmo-genetico&theme=midnight-purple&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=A855F7&text_color=C9D1D9)](https://github.com/samuelcotinguiba/algoritmo-genetico)
-[![ReadMe Card](https://github-readme-stats-hazel-nine-84.vercel.app/api/pin/?username=samuelcotinguiba&repo=BTC-Wallet&theme=midnight-purple&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=A855F7&text_color=C9D1D9)](https://github.com/samuelcotinguiba/BTC-Wallet)
-
-</div>
-
-<br>
-
-## 💡 Frase do Dia
-
-<div align="center">
-  
-  ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&quote=O%20%C3%BAnico%20modo%20de%20fazer%20um%20excelente%20trabalho%20%C3%A9%20amar%20o%20que%20voc%C3%AA%20faz&author=Steve%20Jobs&border=true)
-  
-</div>
-
-<br>
-
 ## 📫 Como me Encontrar
 
 <div align="center">
   
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=2D1B69)](https://www.linkedin.com/in/samuel-cotinguiba-959491352/)
   [![Email](https://img.shields.io/badge/Email-A855F7?style=for-the-badge&logo=gmail&logoColor=white&labelColor=2D1B69)](mailto:samuelcotinguiba@gmail.com)
-  [![Portfolio](https://img.shields.io/badge/Portfolio-9333EA?style=for-the-badge&logo=google-chrome&logoColor=white&labelColor=2D1B69)](https://seu-portfolio.com)
+  [![Credly](https://img.shields.io/badge/Credly-9333EA?style=for-the-badge&logo=credly&logoColor=white&labelColor=2D1B69)](https://www.credly.com/users/samuel-cotinguiba-e-silva)
   
 </div>
 
